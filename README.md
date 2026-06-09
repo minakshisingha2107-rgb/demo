@@ -1,2 +1,3 @@
 # demo
-First git repository
+First git repository.
+Author: - Minakshi Singha 
